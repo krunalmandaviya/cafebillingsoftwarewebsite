@@ -55,3 +55,9 @@ INSERT INTO menu_items (name, category, price, description, image, emoji) VALUES
 ('Cheese Garlic Bread','Snacks',160,'Cheesy garlic toast','https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?w=400&h=300&fit=crop&auto=format','🥖'),
 ('Chocolate Brownie','Desserts',130,'Warm chocolate brownie','https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400&h=300&fit=crop&auto=format','🍫'),
 ('Cheesecake','Desserts',190,'Creamy slice','https://images.unsplash.com/photo-1524351199678-941a58a3df50?w=400&h=300&fit=crop&auto=format','🍰');
+
+CREATE TABLE categories (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(80) UNIQUE NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
